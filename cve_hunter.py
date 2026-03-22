@@ -9,6 +9,8 @@ Usage:
     python3 cve_hunter.py --recon-dir <recon_dir>
 """
 
+import utils.transport
+import utils.session
 import argparse
 import json
 import os

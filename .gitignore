@@ -7,7 +7,6 @@ config.json
 *.json.bak
 
 # API keys and tokens
-.env
 secrets.txt
 api_keys.txt
 
@@ -29,3 +28,5 @@ venv/
 # Tool output
 *.out
 nmap-output/
+config.bat
+node_modules
